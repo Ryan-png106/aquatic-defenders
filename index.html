@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquatic Defenders: Preserve Our Water Worlds</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Responsive Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-2xl font-extrabold text-blue-700">
+                    🌊 Aquatic Defenders
+                </div>
+    <!-- Hamburger Button (visible only on mobile) -->
+      <button id="menu-toggle" class="md:hidden text-blue-700 focus:outline-none text-3xl">☰</button>
+    <!-- Navigation Links -->
+      <div id="menu" class="hidden md:flex flex-col md:flex-row md:space-x-8 absolute md:static top-16 left-0 w-full md:w-auto bg-white md:bg-transparent shadow-md md:shadow-none text-center md:text-left">
+        <a href="#home" class="block md:inline text-gray-700 hover:text-blue-500 px-4 py-2 text-base font-medium transition duration-150" onclick="navigate('home')">Home</a>
+        <a href="#heroes" class="block md:inline text-gray-700 hover:text-blue-500 px-4 py-2 text-base font-medium transition duration-150" onclick="navigate('heroes')">Aquatic Heroes</a>
+        <a href="#mission" class="block md:inline text-gray-700 hover:text-blue-500 px-4 py-2 text-base font-medium transition duration-150" onclick="navigate('mission')">My Mission</a>
+      </div>  
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- Home Page -->
+        <section id="home" class="page-content">
+            <div class="hero-gradient rounded-3xl p-8 lg:p-16 text-white text-center shadow-2xl">
+                <h1 class="text-4xl sm:text-6xl font-black mb-4">Protecting Our Water Worlds</h1>
+                <p class="text-xl sm:text-2xl mb-8 font-light">
+                    Dive into the incredible world of aquatic life. Learn why these amazing plants and animals need our help, and how you can become a real-life Water Hero!
+                </p>
+                <button onclick="navigate('heroes')" class="interactive-button bg-yellow-400 text-blue-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-300">
+                    Start the Adventure!
+                </button>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-white p-6 rounded-xl card-shadow">
+                    <h2 class="text-3xl font-bold text-blue-700 mb-4">Why is Aquatic Life So Special?</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        The ocean covers over 70% of our planet, and it's home to millions of unique creatures—from tiny plankton to giant whales! Aquatic plants, like seaweed and phytoplankton, produce most of the oxygen we breathe. Keeping the water clean is vital for them, and for us! 
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-xl card-shadow">
+                    <h2 class="text-3xl font-bold text-blue-700 mb-4">The Big Challenge</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        Aquatic life faces big threats like pollution, climate change, and habitat destruction. It's up to all of us—kids and adults—to make smart choices every day to protect their homes. Small actions add up to big change. Let's find out how we can help!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aquatic Heroes Page -->
+        <section id="heroes" class="page-content">
+            <h2 class="text-4xl font-extrabold text-blue-800 text-center mb-10">Meet Our Aquatic Heroes!</h2>
+            <div class="text-center mb-8">
+                <p class="text-lg text-gray-700">Click on a hero below to reveal a super fact and learn about their biggest threats.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl text-center card-shadow interactive-button hover:bg-blue-50" onclick="revealFact('turtle')">
+                    <div class="text-5xl mb-4">🐢</div>
+                    <h3 class="text-xl font-bold text-blue-700">The Ancient Swimmer: Sea Turtle</h3>
+                    <p class="text-sm text-gray-500 mt-2">Click to discover their secret!</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center card-shadow interactive-button hover:bg-blue-50" onclick="revealFact('coral')">
+                    <div class="text-5xl mb-4">🐠</div>
+                    <h3 class="text-xl font-bold text-blue-700">The City Builder: Coral Reef</h3>
+                    <p class="text-sm text-gray-500 mt-2">Click to see what makes them special!</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl text-center card-shadow interactive-button hover:bg-blue-50" onclick="revealFact('seagrass')">
+                    <div class="text-5xl mb-4">🌱</div>
+                    <h3 class="text-xl font-bold text-blue-700">The Underwater Forest: Seagrass</h3>
+                    <p class="text-sm text-gray-500 mt-2">Click to learn their super power!</p>
+                </div>
+            </div>
+
+            <div id="fact-display" class="mt-8">
+                <p class="text-center text-lg text-gray-500">A special fact will appear here when you click an Aquatic Hero!</p>
+            </div>
+
+            <div class="mt-12 text-center">
+                <button onclick="navigate('mission')" class="interactive-button bg-blue-500 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-blue-600">
+                    Ready for the Mission?
+                </button>
+            </div>
+        </section>
+
+        <!-- Mission Page -->
+        <section id="mission" class="page-content">
+            <h2 class="text-4xl font-extrabold text-green-700 text-center mb-10">Your Aquatic Preservation Mission</h2>
+            <p class="text-xl text-center text-gray-700 mb-8">
+                Every one of us can be a conservationist. Here are simple, powerful actions you can take today!
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-green-100 p-6 rounded-xl card-shadow">
+                    <h3 class="text-2xl font-bold text-green-800 mb-3">For Kids: Be a Mini-Monitor!</h3>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700">
+                        <li><strong>Reduce, Reuse, Recycle:</strong> Always recycle plastic, and use reusable bottles and bags instead of disposable ones.</li>
+                        <li><strong>Be Water Smart:</strong> Turn off the water while brushing your teeth.</li>
+                        <li><strong>Learn & Share:</strong> Tell your friends and family about the amazing Aquatic Heroes you met!</li>
+                    </ul>
+                </div>
+                <div class="bg-blue-100 p-6 rounded-xl card-shadow">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-3">For Adults: Lead the Way!</h3>
+                    <ul class="list-disc list-inside space-y-3 text-gray-700">
+                        <li><strong>Support Sustainable Seafood:</strong> Choose seafood that is certified sustainable.</li>
+                        <li><strong>Clean Products:</strong> Use non-toxic cleaning products to prevent harmful chemicals.</li>
+                        <li><strong>Community Action:</strong> Join local waterway cleanups!</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-yellow-50 p-8 rounded-xl card-shadow mt-12">
+                <h3 class="text-3xl font-bold text-yellow-800 text-center mb-6">Take the Aquatic Pledge!</h3>
+                <form id="pledge-form" class="space-y-4">
+                    <div>
+                        <label for="pledge-name" class="block text-lg font-medium text-gray-700">Your Name:</label>
+                        <input type="text" id="pledge-name" placeholder="Your Hero Name" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="pledge-action" class="block text-lg font-medium text-gray-700">My Main Pledge Action Is:</label>
+                        <select id="pledge-action" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:ring-blue-500 focus:border-blue-500">
+                            <option value="">-- Select an action --</option>
+                            <option value="plastic">Reduce single-use plastic</option>
+                            <option value="water">Conserve water at home</option>
+                            <option value="cleanup">Help clean up a local water source</option>
+                            <option value="share">Educate others about aquatic life</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="interactive-button w-full bg-yellow-500 text-blue-900 font-bold py-3 rounded-lg text-lg hover:bg-yellow-400">
+                        I Commit!
+                    </button>
+                </form>
+
+                <div id="pledge-result" class="mt-6"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-blue-900 text-white p-6 mt-12 text-center">
+        <p>&copy; 2025 Aquatic Defenders Initiative. All rights reserved. Be a Water Hero!</p>
+    </footer>
+
+    <!-- Link External JS -->
+    <script src="script.js"></script>
+</body>
+</html>

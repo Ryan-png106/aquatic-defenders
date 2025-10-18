@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #e0f7fa;
+    overflow-x: hidden;
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.card-shadow {
+    box-shadow: 0 10px 15px -3px rgba(0, 114, 255, 0.1), 0 4px 6px -2px rgba(0, 114, 255, 0.05);
+}
+
+.interactive-button {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.interactive-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 198, 255, 0.4);
+}
+
+.page-content {
+    min-height: calc(100vh - 80px);
+    display: none;
+}
+
+.nav-active {
+    border-bottom: 3px solid #ffeb3b;
+    font-weight: 700;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+    animation: fadeIn 0.5s ease-out;
+}
